@@ -1,0 +1,297 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1778035969993
+  modified: 1778035969993
+  description: ""
+collection:
+  - name: booking-api-diner
+    meta:
+      id: fld_0a3d80d1119e4b028601193c2bad6f7f
+      created: 1778056154645
+      modified: 1778065015646
+      sortKey: -1778056154645
+      description: ""
+    children:
+      - url: "{{url}}/api/bookings"
+        name: New Request
+        meta:
+          id: req_e10cf27728d94ee3806200f0f3877a02
+          created: 1778056245613
+          modified: 1778060235956
+          isPrivate: false
+          description: ""
+          sortKey: -1778056245613
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{url}}/api/login"
+        name: login
+        meta:
+          id: req_e8a2c900063543f9a0345c45c3ba3f81
+          created: 1778058515648
+          modified: 1778065003381
+          isPrivate: false
+          description: ""
+          sortKey: -1778058515648
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email" : "555@gmail.com",
+            	"password" : "12345678"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{url}}/api/register"
+        name: register
+        meta:
+          id: req_b4199732fdd8486c805ed9a18de448b6
+          created: 1778059928724
+          modified: 1778064993398
+          isPrivate: false
+          description: ""
+          sortKey: -1778059928724
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "555@gmail.com",
+            	"name" : "test2",
+            	"password" : "12345678",
+            	"password_confirmation" : "12345678"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{url}}/api/logout"
+        name: logout
+        meta:
+          id: req_275f06b2ff8d4d79ac85db04e7b2f5a1
+          created: 1778061700018
+          modified: 1778062369301
+          isPrivate: false
+          description: ""
+          sortKey: -1778061700018
+        method: POST
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{url}}/api/bookings"
+        name: create
+        meta:
+          id: req_45fc3f825cac4d99879ecc8c21750327
+          created: 1778062401454
+          modified: 1778065505643
+          isPrivate: false
+          description: ""
+          sortKey: -1778062401454
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"room_name" : "95",
+            	"starts_at" : "2026-05-07T14:00:00",
+            	"ends_at" : "2026-05-07T15:00:00",
+            	"note" : "Разговор с коллегами"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{url}}/api/bookings/:booking"
+        name: destroy
+        meta:
+          id: req_8b70f446b98d43d1a96d536ebd16aa32
+          created: 1778064069906
+          modified: 1778065494128
+          isPrivate: false
+          description: ""
+          sortKey: -1778064069906
+        method: DELETE
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: booking
+            value: "4"
+      - url: "{{url}}/api/bookings/:booking"
+        name: show
+        meta:
+          id: req_3ccf50374d324ce1bd4ab81a335e010d
+          created: 1778065380174
+          modified: 1778065486863
+          isPrivate: false
+          description: ""
+          sortKey: -1778065380174
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: booking
+            value: "5"
+      - url: "{{url}}/api/bookings/:booking"
+        name: edit
+        meta:
+          id: req_0b4d8e5604164bd7bbbb3484964d7353
+          created: 1778065891970
+          modified: 1778066066257
+          isPrivate: false
+          description: ""
+          sortKey: -1778065891970
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"room_name" : "95",
+            	"starts_at" : "2026-05-07T16:00:00",
+            	"ends_at" : "2026-05-07T17:00:00",
+            	"note" : "Разговор с коллегами(перенесено)"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.5.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: booking
+            value: "5"
+    authentication:
+      type: bearer
+      token: 11|tgdb0kmidEIgHPGvVUScjRX7XoQ9jMzsU1yPvt2411f66902
+      prefix: Bearer
+    environment:
+      url: https://bookish-carnival-7v5qq6x7x5v5fwpgp-8000.app.github.dev
+    headers:
+      - name: Accept
+        value: application/json
+        description: ""
+        disabled: false
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1778036071618
+    modified: 1778066100593
+  cookies:
+    - id: d257da08-8d69-4512-bf44-3463ca909180
+      key: .Tunnels.Relay.WebForwarding.Cookies
+      value: CfDJ8NJJuTEdEi5KqensronCVW2mRihcOQ3VU6Xo62Po79vrR3TRB5JNikpj-wyr_Id9uvitVmTwBJocFUnH-zEIsrFs0KIGqvUOiuq0oC6Iym8TeHVgVbkvWSK2q694EhFztbw76queV2oIbBA6OKdE-gxxXJ3DnaX-UpdlH8Gjs299TgKQCsn6Xprmn7dG4cekOqyO27JL-54zGnm59YMYoVzGBTJr0ystX8xOX8PkHsudRTzxerjsyrnvsjACmmCSllyBM7Lw0xl2Q0l0unEhXbPrFoVDcyo18kDjBOeZWRZhlXB31_i__ABaowNQNdMHB9kYiM2wSVfeE1I3JfQkqypMffHr4JY7gGyD24dELkU4r-w2rBfFCKy6YLXcxeD2nYJaFe6yxBLxgPVpIzZ5fStOj6iTAdxVSc_gWPy8eay8wSkFEm1wKsldj0HmHzi25Jw6WsyFV6PcpqMKb2ixJ_PuZzft7piZC3dycD0QV6ay4J_JgdfqCP4tPfjTz9vf5V1TdZEWrZN_d680BaNzkjbkGg3saRS36-gsLXZItZT1oeSCJNnRjrGKyRVP9hJpasOr7SZAnR-qE9l48_mmofoOGNKnEmTSIWjZjg6_gIFfdL1KnqrPzdWxbQff8oHw_uVlci3teOviKGO0tk4A57Pdc9II__OnnWCzkjyShRT07VQrNhNp-m0JfMoRIP5EK77Py_oEaK_9RZtcWPXQ9nwegIHinEtAnCXUd46JX9xdkof4tcP87rKIfchV8x_-UzkaPi2M4hLk4KPSDtRr59wrbLsPCSKfxFqUSMeSc-8c6rVAvzactnwQ5PvI2Y-1tH7XuBEhz6EzgXn9adWQe16F0NyhLng79DD9nP4F8hGr2ZAYk-3b9RRM9ZIBqqkUh11K87afydlPReZGQZ_oXP8dLJNs82Hib1kQNDTssY2N0wK3TnEsXjBvwJ_28S8XP4y_2fPoaSjR338Rm7CzjucukEQ7acv5qYvDxX8lYfFM
+      domain: ideal-halibut-4jvrq5qqp5x9357vv-8000.app.github.dev
+      path: /
+      secure: true
+      httpOnly: false
+      extensions:
+        - Partitioned
+      hostOnly: true
+    - id: d8e5acc5-f3d6-4116-80b7-d7b6dad397e0
+      key: .Tunnels.Relay.WebForwarding.Cookies
+      value: CfDJ8NJJuTEdEi5KqensronCVW2HH7sUN-uQUc0pvCFdZprlKEMp9G_SUyERZQfu5ug39zzqs1j4r6Xah2QZg8GoFmzxj0NI8vBeuKAkrvxml4WJwxxVnfFLHH1PkG1KUfKnbeumSVuJ4Pbv5oBCccxU6vbViwsLtBj5ZfsXu7FUsPfVWc7vH5hHkJj4cgfofHDxFf2PIkwEtcsuWOWXPhxFrpMvXO0h8Ui70vcDK3oSRQxroPPdfqqDunwYZCu2a7P8RClDZew9kB9YCJd74d14QkRQOMLn4Qu4RFZB8Dem7IeivAtY6ijrkHmJSBdnE5FvavepNbTNdX0WEPncXpVpPkfOQzDeoFwHOLvQDtzCErBhT2sNehF2SArVIFfy1WJ2OyywGaeTNljpjXTdkLp_3Ah5xFxH4maJaDeqUogMi9Ba-Ou0_gj7zgD-m9eTDEz0QS3GJViZ1oheQlvHh3qB9M2_lY63wY49bYRP4fU98l5AVNok9UoCNIYY-RDJy2788k78wQAk7gI999KGYgFVgO7d7xzL1yvMZ1AiXo-2ywoniTFqJ0oN0jDIfs0z77HFM4N0Z594uyNPTwAZblM4CFVbuvt_FBMyDvLNbF1Cx6PZ6xPucd0RaeKDwh_RZElUSmnFd4JBbDvNKiRAhKnLKycmcHEONZh-eJzwDsx5YNiUC1nQ-3SY_-TPfDFg1-Ve9EpFHKxUWdX1d-KwMRllEI4cA5feM16jZQujR_EgtPfTCqKU_tNqzkYWm9f3sbkUY4xbphTMYNB0FhzJbTTSN8ll2kZk2B5cdA0pwepzK_MipB1XNFNAV4GghtutH20UObAs_pnvwSXKtKO8RcCgKM2p7TDxbBM_ne7GaR2RbuwanN0APaeyM1z60s2bgT4Xtsva60fs1ImZkdwKaU_G3TZFKhkWQIksLG7UdmsHrWeaqZEGJHfdrCwLG5g8RIKGEPfSTNYu5sJ1nZDjMR1ZC2ArzmfsWxQkxufbrwDOeTE0
+      domain: bookish-carnival-7v5qq6x7x5v5fwpgp-8000.app.github.dev
+      path: /
+      secure: true
+      httpOnly: false
+      extensions:
+        - Partitioned
+      hostOnly: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1778036071615
+    modified: 1778036071615
+    isPrivate: false
